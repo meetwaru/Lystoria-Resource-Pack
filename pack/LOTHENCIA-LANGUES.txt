@@ -1,0 +1,36 @@
+# Lystoria — Langues du Lys Noir v1.1.0
+
+Resource pack compagnon pour Minecraft Java 26.2, format 88.0.
+
+Langues incluses :
+
+- français (`fr_fr`) ;
+- anglais américain (`en_us`) ;
+- japonais (`ja_jp`).
+
+Le jeu sélectionne automatiquement la traduction correspondant à la langue
+choisie par chaque joueur. Les noms vanilla des armes, comme l’épée en diamant,
+proviennent directement des traductions de Minecraft.
+
+Les armes renommées à l’enclume conservent leur nom personnalisé. Ce nom
+apparaît en or avec la police `lothencia_lys_noir:arme_nommee` : les lettres
+latines prennent l’apparence de runes de table d’enchantement, tandis que les
+accents, kana et kanji utilisent une police Unicode de secours pour rester
+lisibles.
+
+Cette version traduit également tout l’événement de la **Chute du Dernier
+Pétale**, les dialogues de Nerethys Vaelora, le titre de l’Anomalie couronnée,
+l’Écho de l’Impossible et le Pétale du Destin Rompu.
+
+## Installation locale
+
+Placer le ZIP dans `.minecraft/resourcepacks/`, l’activer dans le menu
+**Options > Resource Packs**, puis rejoindre le monde ou le serveur.
+
+## Installation sur un serveur
+
+Le serveur doit proposer ce ZIP comme resource pack serveur. Il faut héberger
+le fichier sur une URL HTTPS directe, puis renseigner `resource-pack` et
+`resource-pack-sha1` dans `server.properties`.
+
+Sans ce resource pack, le datapack conserve un texte français de secours.

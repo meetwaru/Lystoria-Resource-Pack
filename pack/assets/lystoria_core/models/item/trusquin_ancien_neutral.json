@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "lystoria_core:item/trusquin_ancien_neutral_16"
+  }
+}

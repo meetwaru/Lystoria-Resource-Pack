@@ -1,0 +1,24 @@
+LYSTORIA RESOURCE PACK — MATCHA FLAVOURED 1.03
+
+This combined resource pack is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International license:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+It incorporates the assets of "Matcha Flavoured 1.03" by Klei Wright
+(`klei_wright`):
+https://modrinth.com/datapack/matcha-flavoured/version/1.03
+
+Changes made for this distribution:
+- only Matcha's `assets/` tree is included; its gameplay `data/` tree is omitted;
+- the Matcha assets are combined with original Lystoria resources;
+- Lystoria resources are applied last if an asset path collides;
+- the pack metadata and this licence notice identify the combined Lystoria pack.
+
+The original Matcha credits are included as `MATCHA-CREDITS.txt`. In particular,
+the "Golden" music disc is credited there to Ciren. Neither Klei Wright, Ciren,
+nor any person named in those credits endorses Lystoria or this adaptation.
+
+Original Lystoria contributions in this combined resource pack are made available
+under the same CC BY-NC-SA 4.0 licence. Commercial use is prohibited, attribution
+must be retained, changes must be indicated, and distributed adaptations must use
+the same licence.
